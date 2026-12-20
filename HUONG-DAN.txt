@@ -1,0 +1,17 @@
+VIETSUB YOUTUBE
+
+CÀI ĐẶT
+1. Giải nén ZIP vào một thư mục và giữ lại thư mục đó.
+2. Trên Chrome máy tính, mở chrome://extensions.
+3. Bật Chế độ dành cho nhà phát triển (Developer mode).
+4. Nhấn Tải tiện ích đã giải nén (Load unpacked). Chọn thư mục chứa manifest.json.
+5. Tải lại các tab YouTube đã mở.
+
+SỬ DỤNG
+1. Mở một video thông thường trên www.youtube.com và bật CC.
+2. Chọn ngôn ngữ phụ đề trong phần cài đặt của trình phát. Mở Vietsub ngay bên dưới trình phát và chọn cùng ngôn ngữ CC.
+3. Bật Hiện Vietsub, Đọc tiếng Việt, hoặc cả hai. Nhấn Bắt đầu.
+4. Lần đầu dịch từ một ngôn ngữ, Chrome có thể cần mạng để tải mô hình. Nếu bản dịch tích hợp của Chrome không khả dụng, hãy thử chọn Tự động dịch → Tiếng Việt trong phần phụ đề YouTube, sau đó chọn Tiếng Việt (CC đã dịch) trong tiện ích.
+5. Để dừng, mở Vietsub và nhấn Dừng.
+
+Tiện ích dịch văn bản phụ đề CC khi video đang phát. Video cần có CC. Phụ đề và giọng đọc được phát trong lúc xem, bản này không xuất tệp SRT hay tệp âm thanh. Giọng đọc cần Chrome nhận diện được giọng tiếng Việt trên máy. Bạn có thể giảm âm lượng trình phát YouTube để nghe rõ lời đọc.

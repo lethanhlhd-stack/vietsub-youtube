@@ -1,0 +1,22 @@
+#movie_player.vietsub-showing .ytp-caption-window-container { opacity: 0 !important; }
+#movie_player > .vietsub-overlay {
+  position: absolute;
+  z-index: 50;
+  bottom: 15%;
+  bottom: clamp(52px, 15%, 130px);
+  left: 50%;
+  transform: translateX(-50%);
+  max-width: 90%;
+  width: max-content;
+  padding: .28em .52em;
+  box-sizing: border-box;
+  border-radius: .28em;
+  background: rgba(0, 0, 0, .88);
+  color: white;
+  font: 600 clamp(16px, 2.2vw, 38px)/1.35 system-ui, sans-serif;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+  text-align: center;
+  pointer-events: none;
+}
+#movie_player > .vietsub-overlay[hidden] { display: none; }
